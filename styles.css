@@ -1646,10 +1646,19 @@ h1 {
     padding: 16px 20px;
     border-radius: 0;
     max-width: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  .logo {
+    order: 1;
+    flex-shrink: 0;
   }
 
   .hamburger {
     display: flex;
+    order: 3;
+    margin-left: 8px;      /* sedikit jarak dari tombol */
   }
 
   .nav-menu {
@@ -1676,8 +1685,10 @@ h1 {
   }
 
   .auth-buttons {
-    display: flex;        /* atau block */
+    display: flex;
     gap: 8px;
+    order: 2;         
+    margin-left: auto; 
   }
 
   .main-content {
