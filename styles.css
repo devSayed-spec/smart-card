@@ -1675,25 +1675,9 @@ h1 {
     margin: 15px 0;
   }
 
-  /* show auth buttons on mobile as small floating buttons */
   .auth-buttons {
-    display: flex;
+    display: flex;        /* atau block */
     gap: 8px;
-    position: fixed;
-    right: 12px;
-    top: calc(12px + env(safe-area-inset-top));
-    z-index: 1002;
-    background: transparent;
-    padding: 6px;
-    align-items: center;
-  }
-
-  .auth-buttons .login-btn,
-  .auth-buttons .signup-btn {
-    padding: 8px 12px;
-    font-size: 12px;
-    border-radius: 10px;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.4);
   }
 
   .main-content {
