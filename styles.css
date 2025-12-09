@@ -1675,8 +1675,17 @@ h1 {
     margin: 15px 0;
   }
 
+  /* show auth buttons on mobile below the navbar (centered) */
   .auth-buttons {
-    display: none;
+    display: flex;
+    gap: 8px;
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 76px;
+    z-index: 1002;
+    background: transparent;
+    padding: 6px;
   }
 
   .main-content {
